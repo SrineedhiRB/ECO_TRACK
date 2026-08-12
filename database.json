@@ -1,0 +1,302 @@
+{
+  "users": [
+    {
+      "id": "1770221698523",
+      "name": "API Test",
+      "email": "api@test.com",
+      "username": "apitest2",
+      "password": "pass123",
+      "accountType": "individual",
+      "ecoCoins": 820,
+      "joinedDate": "2026-02-04T16:14:58.523Z"
+    },
+    {
+      "id": "1770221866976",
+      "name": "dxfghjk",
+      "email": "srieerie@gmail.com",
+      "username": "tfygvbuhjn",
+      "password": "1234567890",
+      "accountType": "individual",
+      "gender": "male",
+      "ecoCoins": 100,
+      "joinedDate": "2026-02-04T16:17:46.976Z"
+    },
+    {
+      "id": "1770221920482",
+      "name": "Sri",
+      "email": "lingeshraj07@gmail.com",
+      "username": "deeps_sia",
+      "password": "1234567890",
+      "accountType": "individual",
+      "gender": "male",
+      "ecoCoins": 100,
+      "joinedDate": "2026-02-04T16:18:40.482Z"
+    },
+    {
+      "id": "1770224233331",
+      "name": "dfgh",
+      "email": "lopez341@gmail.com",
+      "username": "co",
+      "password": "123456",
+      "accountType": "individual",
+      "gender": "prefer-not-to-say",
+      "ecoCoins": 100,
+      "joinedDate": "2026-02-04T16:57:13.331Z"
+    },
+    {
+      "id": "1770226065323",
+      "name": "Sri",
+      "email": "zaarafarhana786@gmail.com",
+      "username": "com",
+      "password": "12345",
+      "accountType": "individual",
+      "gender": "male",
+      "ecoCoins": 100,
+      "joinedDate": "2026-02-04T17:27:45.323Z"
+    },
+    {
+      "id": "1770226671005",
+      "name": "Sri",
+      "email": "lopez341@gmail.com",
+      "username": "comm",
+      "password": "12345",
+      "accountType": "family",
+      "gender": "female",
+      "ecoCoins": 100,
+      "joinedDate": "2026-02-04T17:37:51.005Z"
+    },
+    {
+      "id": "1770610708474",
+      "name": "abc",
+      "email": "abc@gmail.com",
+      "username": "anbc",
+      "password": "123",
+      "accountType": "individual",
+      "gender": "prefer-not-to-say",
+      "ecoCoins": 100,
+      "joinedDate": "2026-02-09T04:18:28.474Z"
+    },
+    {
+      "id": "1770610740559",
+      "name": "abc",
+      "email": "abc@gmail.com",
+      "username": "abc",
+      "password": "123",
+      "accountType": "individual",
+      "gender": "prefer-not-to-say",
+      "ecoCoins": 100,
+      "joinedDate": "2026-02-09T04:19:00.559Z"
+    },
+    {
+      "id": "1770641062296",
+      "name": "abcde",
+      "email": "abcde@gmail.com",
+      "username": "abcde",
+      "password": "12345678",
+      "accountType": "individual",
+      "gender": "female",
+      "ecoCoins": 100,
+      "joinedDate": "2026-02-09T12:44:22.296Z"
+    }
+  ],
+  "emissions": [
+    {
+      "id": "1770221750740",
+      "date": "2026-02-04T16:15:50.741Z",
+      "category": "electricity",
+      "totalEmissions": 85,
+      "details": {
+        "units": 100
+      }
+    },
+    {
+      "id": "1770223740772",
+      "date": "2026-02-04T16:49:00.772Z",
+      "category": "grocery",
+      "totalEmissions": 1.75,
+      "details": {
+        "items": [
+          {
+            "name": "Detected Item 1",
+            "quantity": 2,
+            "unit": "units"
+          },
+          {
+            "name": "Detected Item 2",
+            "quantity": 1.5,
+            "unit": "kg"
+          }
+        ],
+        "bagType": "THIN_PLASTIC"
+      }
+    },
+    {
+      "id": "1770225177057",
+      "date": "2026-02-04T17:12:57.057Z",
+      "category": "grocery",
+      "totalEmissions": 255.5,
+      "details": {
+        "items": [
+          {
+            "name": "Organic Apples",
+            "quantity": 1,
+            "unit": "kg"
+          },
+          {
+            "name": "Milk (Dairy)",
+            "quantity": 2,
+            "unit": "L"
+          },
+          {
+            "name": "Rice (Basmati)",
+            "quantity": 5,
+            "unit": "kg"
+          },
+          {
+            "name": "Chicken Breast",
+            "quantity": 500,
+            "unit": "g"
+          },
+          {
+            "name": "Single-Use Plastic Bags",
+            "quantity": 3,
+            "unit": "pcs"
+          }
+        ],
+        "bagType": "NONE"
+      },
+      "analysis": {
+        "statusLabel": "Danger - High Impact",
+        "suggestions": [
+          "Avoid single-use plastics; they add significant hidden carbon costs.",
+          "Buy local and seasonal produce to cut transport emissions.",
+          "Reduce meat consumption; plant-based diets have lower footprints."
+        ]
+      }
+    },
+    {
+      "id": "1770610803050",
+      "date": "2026-02-09T04:20:03.050Z",
+      "category": "grocery",
+      "totalEmissions": 5,
+      "details": {
+        "items": [
+          {
+            "name": "rice",
+            "quantity": 10,
+            "unit": "kg"
+          }
+        ],
+        "bagType": "CLOTH"
+      },
+      "analysis": {
+        "statusLabel": "Ok - Within Efficient Limits",
+        "suggestions": [
+          "Great job! Keep maintaining this efficiency.",
+          "Share your tips with friends to earn extra Eco Coins.",
+          "Try to reduce by another 5% next time to reach 'Super Saver' status."
+        ]
+      }
+    },
+    {
+      "id": "1770645987640",
+      "date": "2026-02-09T14:06:27.640Z",
+      "category": "grocery",
+      "totalEmissions": 7,
+      "details": {
+        "items": [
+          {
+            "name": "Assorted Vegetables",
+            "quantity": 2,
+            "unit": "kg",
+            "emissionFactor": 0.5,
+            "itemEmission": 1
+          },
+          {
+            "name": "Snacks & Processed Food",
+            "quantity": 4,
+            "unit": "packs",
+            "emissionFactor": 1.5,
+            "itemEmission": 6
+          }
+        ],
+        "bagType": "NONE"
+      },
+      "analysis": {
+        "statusLabel": "Ok - Within Efficient Limits",
+        "suggestions": [
+          "Great job! Keep maintaining this efficiency.",
+          "Share your tips with friends to earn extra Eco Coins.",
+          "Try to reduce by another 5% next time to reach 'Super Saver' status."
+        ]
+      }
+    },
+    {
+      "id": "1770649669204",
+      "date": "2026-02-09T15:07:49.204Z",
+      "category": "grocery",
+      "totalEmissions": 17.7,
+      "details": {
+        "items": [
+          {
+            "name": "Rice",
+            "quantity": 1,
+            "unit": "kg",
+            "emissionFactor": 2.7,
+            "itemEmission": 2.7
+          },
+          {
+            "name": "Cheese",
+            "quantity": 6,
+            "unit": "unit",
+            "emissionFactor": 2.5,
+            "itemEmission": 15
+          }
+        ],
+        "bagType": "NONE"
+      },
+      "analysis": {
+        "statusLabel": "Ok - Within Efficient Limits",
+        "suggestions": [
+          "Great job! Keep maintaining this efficiency.",
+          "Share your tips with friends to earn extra Eco Coins.",
+          "Try to reduce by another 5% next time to reach 'Super Saver' status."
+        ]
+      }
+    },
+    {
+      "id": "1770650121156",
+      "date": "2026-02-09T15:15:21.156Z",
+      "category": "electricity",
+      "totalEmissions": 5.1,
+      "details": {
+        "units": 6
+      },
+      "analysis": {
+        "statusLabel": "Ok - Within Efficient Limits",
+        "suggestions": [
+          "Great job! Keep maintaining this efficiency.",
+          "Share your tips with friends to earn extra Eco Coins.",
+          "Try to reduce by another 5% next time to reach 'Super Saver' status."
+        ]
+      }
+    },
+    {
+      "id": "1770650189990",
+      "date": "2026-02-09T15:16:29.990Z",
+      "category": "gas",
+      "totalEmissions": 1.49,
+      "details": {
+        "kg": 0.5
+      },
+      "analysis": {
+        "statusLabel": "Ok - Within Efficient Limits",
+        "suggestions": [
+          "Great job! Keep maintaining this efficiency.",
+          "Share your tips with friends to earn extra Eco Coins.",
+          "Try to reduce by another 5% next time to reach 'Super Saver' status."
+        ]
+      }
+    }
+  ]
+}
